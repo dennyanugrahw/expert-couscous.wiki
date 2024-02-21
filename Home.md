@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#heading-1)
+2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
+
 # Heading 1
 | **Information type** | **Description** |
  --- | ---
@@ -5,10 +9,14 @@
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-
 ## Heading 2
-### Heading 3
+### This is a long title for a place to link to!
 Welcome to the expert-couscous wiki!
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=pcGlLHPoysc"> 
+		<img src="https://img.youtube.com/vi/pcGlLHPoysc/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
