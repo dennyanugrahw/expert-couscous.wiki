@@ -28,7 +28,7 @@ Screen sharing allows the participants in a group video call to share their mobi
 5. Choose what to share. A new window will pop up showing thumbnails of all open windows on your computer. Select the screen you want to share by clicking on its thumbnail.
 | Information type | Description |
 --- | ---
-| Crome Tab | Use it to provide conceptual information, answering the question "What is this?" |
+| Chrome Tab | Use it to provide conceptual information, answering the question "What is this?" |
 | Window | Use it to provide instructional information, answering the question "How to do this?" |
 | Entire Screen | Use it to provide additional information, such as a table with reference values, or additional information |
 
