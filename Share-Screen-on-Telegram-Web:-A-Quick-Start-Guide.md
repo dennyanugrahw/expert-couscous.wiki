@@ -24,8 +24,14 @@ Screen sharing allows the participants in a group video call to share their mobi
 
 4. Click on Screencast from the available option. A menu will appear
 ##### Figure 4. Screencast menu
-
+![Tombol screencast](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/4c69e7a4-088f-411d-92e6-7d589344efc3)
 5. Choose what to share. A new window will pop up showing thumbnails of all open windows on your computer. Select the screen you want to share by clicking on its thumbnail.
+| Information type | Description |
+--- | ---
+| Concept | Use it to provide conceptual information, answering the question "What is this?" |
+| Task | Use it to provide instructional information, answering the question "How to do this?" |
+| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+
 ##### Figure 5. Screen Share thumbnail.
 6. Click share screen to begin broadcasting your selected screen.
 ##### Figure 6. Screen Share broadcast
