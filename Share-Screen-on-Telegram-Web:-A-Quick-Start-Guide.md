@@ -32,7 +32,7 @@ Screen sharing allows the participants in a group video call to share their mobi
 | Window | Use it to provide instructional information, answering the question "How to do this?" |
 | Entire Screen | Use it to provide additional information, such as a table with reference values, or additional information |
 ##### Figure 5. Screen Share thumbnail.
-
+![Tombol Share](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/6b0bb656-2bba-45aa-af29-e5b7f44baa84)
 ##### Figure 5. Screen Share broadcast
 6. Click the red Stop Screencast in the video call window to stop share screen.
 ##### Figure 7. Stop Screencast
