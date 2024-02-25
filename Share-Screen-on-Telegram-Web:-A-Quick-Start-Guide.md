@@ -1,6 +1,8 @@
 # Table of Contents
-1. [My Topic Title](#My-Topic-Title)
-2. [My topic subtitle](#my-topic-subtitle)
+1. [What is Telegram](#what-is-telegram)
+2. [What is Telegram Screen Sharing?](#what-is-telegram-screen-sharing)
+3. [How to Share Screen during Telegram Video Call](#how-to-share-screen-during-telegram-video-call)
+4. 
 
 # What is Telegram?
 Telegram is a cloud-based, cross-platform, encrypted instant messaging (IM) service. It was originally launched for iOS on 14 August 2013 and Android in October 2013. It allows users to exchange messages, share media and files, hold private and group voice or video calls, as well as public livestreams.
@@ -15,8 +17,8 @@ Screen sharing allows the participants in a group video call to share their mobi
 ##### Figure 2. Video call in Telegram web
 ![Telepon Telegram](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/da14920f-0048-446f-9f49-e8e0db4515b7)
 
-2. The appearance from web (Figure 3).
-3. The appearance from mobile (Figure 3).
+2. The appearance from web [Figure 3](#figure-3-output-from-web).
+3. The appearance from mobile [Figure 3](#figure-3-output-from-mobile).
 ##### Figure 3. Output from web
 ![Tampilan desktop](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/e9b069a8-3346-41b4-bf45-8404bdb36f71)
 ##### Figure 3. Output from mobile
@@ -34,8 +36,8 @@ Screen sharing allows the participants in a group video call to share their mobi
 ##### Figure 5. Screen Share thumbnail.
 ![Tombol Share](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/6b0bb656-2bba-45aa-af29-e5b7f44baa84)
 
-6. The appearance from web (Figure 6)
-7. The appearance from mobile (Figure 6)
+6. The appearance from web [Figure 6](#figure-6-output-from-web)
+7. The appearance from mobile [Figure 6](#figure-6-output-from-mobile)
 ##### Figure 6. Output from web
 ![Tampilan dekstop 1](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/fd8c1309-7ef5-417e-972d-9fb32621efb6)
 ##### Figure 6. Output from mobile
