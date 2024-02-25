@@ -32,9 +32,9 @@ Screen sharing allows the participants in a group video call to share their mobi
 A new window will pop up showing thumbnails of all open windows on your computer. Select the screen you want to share by clicking on its thumbnail. Click share to begin broadcasting your selected screen.
 | Information type | Description |
 --- | ---
-| Chrome Tab | Use it to provide conceptual information, answering the question "What is this?" |
-| Window | Use it to provide instructional information, answering the question "How to do this?" |
-| Entire Screen | Use it to provide additional information, such as a table with reference values, or additional information |
+| Chrome Tab | This will share currently open Chrome Tab Menu |
+| Window | This will share only on your window screen |
+| Entire Screen | This will share everything on your desktop with the other caller |
 ##### Figure 5. Screen Share thumbnail.
 ![Tombol Share](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/6b0bb656-2bba-45aa-af29-e5b7f44baa84)
 
