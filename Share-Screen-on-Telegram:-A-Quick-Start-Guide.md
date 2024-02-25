@@ -11,4 +11,4 @@ Telegram is a cloud-based, cross-platform, encrypted instant messaging (IM) serv
 Screen sharing allows the participants in a group video call to share their mobile screen and display documents or videos or whatever they want others to see. The Screencast feature is available on both the mobile and the desktop versions of Telegram. With it, you can showcase your phone or PC’s screen to up to 1000 people at once. Read along to learn how to use it.
 
 # How to Share Screen during Telegram Video Call
-1. Navigate to 
+1. Navigate to video call with desired contact(s) and click call button at the top left.
