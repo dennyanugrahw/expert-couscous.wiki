@@ -5,7 +5,7 @@
 # What is Telegram?
 Telegram is a cloud-based, cross-platform, encrypted instant messaging (IM) service. It was originally launched for iOS on 14 August 2013 and Android in October 2013. It allows users to exchange messages, share media and files, hold private and group voice or video calls, as well as public livestreams.
 ##### Figure 1. Telegram chat in Telegram Web
-
+![Interface awal Telegram](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/197ea322-4b43-46d7-b542-fe7e9c2dfb90)
 
 # What is Telegram Screen Sharing?
 Screen sharing allows the participants in a group video call to share their mobile screen and display documents or videos or whatever they want others to see. The Screencast feature is available on both the mobile and the desktop versions of Telegram. With it, you can showcase your phone or PC’s screen to up to 1000 people at once. Read along to learn how to use it.
