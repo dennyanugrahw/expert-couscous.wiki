@@ -22,4 +22,11 @@ Screen sharing allows the participants in a group video call to share their mobi
 ##### Figure 3. Output from mobile
 ![Tampilan mobileku](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/ce0ee18f-9c53-472d-9df7-7024e9aa3481)
 
-4. 
+4. Click on Screencast from the available option. A menu will appear
+##### Figure 4. Screencast menu
+5. Choose what to share. A new window will pop up showing thumbnails of all open windows on your computer. Select the screen you want to share by clicking on its thumbnail.
+##### Figure 5. Screen Share thumbnail.
+6. Click share screen to begin broadcasting your selected screen.
+##### Figure 6. Screen Share broadcast
+7. Click the red Stop Screencast in the video call window to stop share screen.
+##### Figure 7. Stop Screencast
