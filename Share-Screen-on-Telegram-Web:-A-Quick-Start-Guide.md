@@ -40,3 +40,6 @@ Screen sharing allows the participants in a group video call to share their mobi
 ![Tampilan dekstop 1](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/fd8c1309-7ef5-417e-972d-9fb32621efb6)
 ##### Figure 6. Output from mobile
 ![Tampilan mobile 1](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/060d6bc8-a222-4f41-8261-f44586cbfd9b)
+
+8. Click the Stop Sharing in the video call window to stop share screen.
+##### Figure 7. Stop sharing share screen
