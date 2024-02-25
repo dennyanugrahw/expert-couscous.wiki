@@ -18,5 +18,6 @@ Screen sharing allows the participants in a group video call to share their mobi
 2. The appearance from web (Figure 3).
 3. The appearance from mobile (Figure 3).
 ##### Figure 3. Output from web
-
+![Tampilan desktop](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/e9b069a8-3346-41b4-bf45-8404bdb36f71)
 ##### Figure 3. Output from mobile
+![Tampilan mobileku](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/ce0ee18f-9c53-472d-9df7-7024e9aa3481)
