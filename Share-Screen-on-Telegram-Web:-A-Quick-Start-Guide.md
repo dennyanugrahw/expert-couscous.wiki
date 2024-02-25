@@ -43,3 +43,4 @@ Screen sharing allows the participants in a group video call to share their mobi
 
 8. Click the Stop Sharing in the video call window to stop share screen.
 ##### Figure 7. Stop sharing share screen
+![Stop share](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/a30553f3-c496-4a55-aace-40e379819b16)
