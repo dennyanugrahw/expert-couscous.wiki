@@ -24,6 +24,7 @@ Screen sharing allows the participants in a group video call to share their mobi
 
 4. Click on Screencast from the available option. A menu will appear
 ##### Figure 4. Screencast menu
+
 5. Choose what to share. A new window will pop up showing thumbnails of all open windows on your computer. Select the screen you want to share by clicking on its thumbnail.
 ##### Figure 5. Screen Share thumbnail.
 6. Click share screen to begin broadcasting your selected screen.
