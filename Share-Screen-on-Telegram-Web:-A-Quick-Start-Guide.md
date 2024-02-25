@@ -2,7 +2,7 @@
 1. [What is Telegram](#what-is-telegram)
 2. [What is Telegram Screen Sharing?](#what-is-telegram-screen-sharing)
 3. [How to Share Screen during Telegram Video Call](#how-to-share-screen-during-telegram-video-call)
-4. 
+4. [Choose what to share](#choose-what-to-share)
 
 # What is Telegram?
 Telegram is a cloud-based, cross-platform, encrypted instant messaging (IM) service. It was originally launched for iOS on 14 August 2013 and Android in October 2013. It allows users to exchange messages, share media and files, hold private and group voice or video calls, as well as public livestreams.
@@ -27,7 +27,9 @@ Screen sharing allows the participants in a group video call to share their mobi
 4. Click on Screencast from the available option. A menu will appear
 ##### Figure 4. Screencast menu
 ![Tombol screencast](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/4c69e7a4-088f-411d-92e6-7d589344efc3)
-5. Choose what to share. A new window will pop up showing thumbnails of all open windows on your computer. Select the screen you want to share by clicking on its thumbnail. Click share to begin broadcasting your selected screen.
+
+# Choose what to share 
+A new window will pop up showing thumbnails of all open windows on your computer. Select the screen you want to share by clicking on its thumbnail. Click share to begin broadcasting your selected screen.
 | Information type | Description |
 --- | ---
 | Chrome Tab | Use it to provide conceptual information, answering the question "What is this?" |
@@ -36,13 +38,13 @@ Screen sharing allows the participants in a group video call to share their mobi
 ##### Figure 5. Screen Share thumbnail.
 ![Tombol Share](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/6b0bb656-2bba-45aa-af29-e5b7f44baa84)
 
-6. The appearance from web [Figure 6](#figure-6-output-from-web)
-7. The appearance from mobile [Figure 6](#figure-6-output-from-mobile)
+5. The appearance from web [Figure 6](#figure-6-output-from-web)
+6. The appearance from mobile [Figure 6](#figure-6-output-from-mobile)
 ##### Figure 6. Output from web
 ![Tampilan dekstop 1](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/fd8c1309-7ef5-417e-972d-9fb32621efb6)
 ##### Figure 6. Output from mobile
 ![Tampilan mobile 1](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/060d6bc8-a222-4f41-8261-f44586cbfd9b)
 
-8. Click the Stop Sharing in the video call window to stop share screen.
+7. Click the Stop Sharing in the video call window to stop share screen.
 ##### Figure 7. Stop sharing share screen
 ![Stop share](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/a30553f3-c496-4a55-aace-40e379819b16)
