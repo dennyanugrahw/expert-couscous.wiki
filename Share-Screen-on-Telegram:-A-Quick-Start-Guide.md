@@ -12,3 +12,5 @@ Screen sharing allows the participants in a group video call to share their mobi
 
 # How to Share Screen during Telegram Video Call
 1. Navigate to video call with desired contact(s) and click call button at the top left.
+##### Figure 2. Video call in Telegram web
+![Telepon Telegram](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/da14920f-0048-446f-9f49-e8e0db4515b7)
