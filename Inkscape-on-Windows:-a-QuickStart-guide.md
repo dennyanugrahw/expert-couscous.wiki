@@ -6,5 +6,6 @@
 2. Navigate to the Inkscape Homepage [inkscape.org](inkscape.org)
 3. Click on the **Download Now!** button on the middle of the webpage. This will initiate the download of a Windows Installer Package, which will appear in the download bar on the middle of the webpage.
 
+![Tombol download now](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/8fede2a0-be2a-4f1e-a85e-cb660592e818)
 
 
