@@ -7,5 +7,6 @@
 3. Click on the **Download Now!** button on the middle of the webpage. This will initiate the download of a Windows Installer Package, which will appear in the download bar on the middle of the webpage.
 
 ![Tombol download now](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/8fede2a0-be2a-4f1e-a85e-cb660592e818)
+![Windows Installer Package](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/616ea0f1-bd99-44f0-b01c-6ed0ae652cde)
 
-
+4. Click on the arrow on the right side of the file and select Open.
