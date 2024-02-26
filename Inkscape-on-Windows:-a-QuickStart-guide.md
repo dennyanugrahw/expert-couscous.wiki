@@ -10,3 +10,9 @@
 ![Windows Installer Package](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/616ea0f1-bd99-44f0-b01c-6ed0ae652cde)
 
 4. Click on the arrow on the right side of the file and select Open.
+
+![Download Inkscape](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/901d7a3f-245e-4a3a-b5ab-da1a6a6bb0b1)
+
+5. Once the Inkscape app appears in your Downloads folder, double-click on it. This will prompt a pop-up window, in which you will be asked to install if you want to open Inkscape.
+6. Follow Inkscape process installation until finished.
+7. You are now ready to start your first project on Inkscape.
