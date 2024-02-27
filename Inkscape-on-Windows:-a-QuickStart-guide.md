@@ -16,3 +16,20 @@
 5. Once the Inkscape app appears in your Downloads folder, double-click on it. This will prompt a pop-up window, in which you will be asked to install if you want to open Inkscape.
 6. Follow Inkscape process installation until finished.
 7. You are now ready to start your first project on Inkscape.
+
+# Task 2: How to start your first project on Inkscape
+1. Inkscape will show a Documents window. First off, you should decide whether you want to work on a blank document or on a template.
+* * Blank document
+<ol type="a">
+  <li>On Menu Bar, click File and then click New</li>
+</ol>
+
+* * Template
+<ol type="a">
+  <li>On Menu Bar, click New from Template. This will show seven options of popular templates you can choose from.</li>
+  <li>Double-click on the template which you prefer.</li>
+</ol> 
+
+2. You are now ready to edit your project.
+
+# Reference: The components of the Inkscape main view
