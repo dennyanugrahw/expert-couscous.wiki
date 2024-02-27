@@ -33,3 +33,32 @@
 2. You are now ready to edit your project.
 
 # Reference: The components of the Inkscape main view
+![Components](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/66146111-714e-402a-b3a9-4fb6cc3bf967)
+1. **Menu Bar.** 
+The menu bar contains menus for managing documents in general, such as File → Save to save the document and File → Print to print the document.
+
+2. **Commands Bar.**
+The Commands bar contains icons which are shortcuts for basic commands such as print, open, save, and so on.
+
+3. **Tool Controls Bar.** 
+The Tool Controls Bar contains icons for modifying objects, for example rotating and adjusting the size or layout of the object sequence.
+
+4. **Ruler.** 
+The ruler or ruler functions to see and estimate the size of the image in pixels.
+
+5. **Scroll bar.** 
+Scroll bars are useful for scrolling the document screen up-down and left-right.
+
+6. **Worksheets.**
+A worksheet is a place to place the objects you create.
+
+7. **Palette.** 
+The palette contains colors that you can use to color objects. When you click on an object, then click on the color you want in the Palette, the object's color will change.
+
+8. **Status Bar.** 
+You can use the status bar to see the status of the Inkscape document you are creating. The Status bar contains information such as the color of the object and the position of the object when viewed in size on the ruler. You can also use the status bar to zoom (zoom in and out) the document display.
+
+9. **Tool box.** 
+The tool box contains tools that are very useful in the process of planning and designing a design.
+
+# Task 3: 
