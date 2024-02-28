@@ -61,4 +61,5 @@ You can use the status bar to see the status of the Inkscape document you are cr
 9. **Tool box.** 
 The tool box contains tools that are very useful in the process of planning and designing a design.
 
-# Task 3: 
+# Task 3: How to add and modify text in your artboard
+1. Click Text on the **Menu Bar** and click **Text and Font**
