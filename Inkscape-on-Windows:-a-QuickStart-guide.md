@@ -62,4 +62,11 @@ You can use the status bar to see the status of the Inkscape document you are cr
 The tool box contains tools that are very useful in the process of planning and designing a design.
 
 # Task 3: How to add and modify text in your artboard
-1. Click Text on the **Menu Bar** and click **Text and Font**
+1. On the canvas, press **"T"** on your keyboard. The cursor will change to an **A**.
+2. Once the Text tool is active, click anywhere on your canvas to open a text box.
+3. Type your text directly afterwards in the text box. You can change the the font style and size on the menu below the **Menu Bar**.
+
+
+
+4. You can click Enter to continue in the next line
+5. If you want to change the cursor at the desired position, Left-click on the canvas
