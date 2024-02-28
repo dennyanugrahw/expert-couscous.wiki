@@ -66,7 +66,10 @@ The tool box contains tools that are very useful in the process of planning and 
 2. Once the Text tool is active, click anywhere on your canvas to open a text box.
 3. Type your text directly afterwards in the text box. You can change the the font style and size on the menu below the **Menu Bar**.
 
+![Click on canvas](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/996c1ee0-7548-4b20-8dc3-d9d594a27ef7)
 
+4. You can click Enter to continue in the next line.
+5. If you want to change the cursor at the desired position, Left-click on the canvas.
+6. When you want to put your (longer) text into a specific area that you have reserved for it, click-and-drag on the canvas. This will create a frame for a flowed text with a blue border, in which the text can be inserted.
 
-4. You can click Enter to continue in the next line
-5. If you want to change the cursor at the desired position, Left-click on the canvas
+# Task 4: 
