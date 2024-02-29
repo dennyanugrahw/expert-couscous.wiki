@@ -72,4 +72,9 @@ The tool box contains tools that are very useful in the process of planning and 
 5. If you want to change the cursor at the desired position, Left-click on the canvas.
 6. When you want to put your (longer) text into a specific area that you have reserved for it, click-and-drag on the canvas. This will create a frame for a flowed text with a blue border, in which the text can be inserted.
 
-# Task 4: 
+![click and drag](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/11420474-53fd-4967-a329-c8e95c1cfaad)
+
+# Task 4: How to add and modify shapes in your canvas
+1. Select The Shape Tool you want to insert from the toolbox on the left (Rectangle Tool, Ellipse/Arc Tool, Star/Polygon Tool, 3D Box Tool, Spiral Tool).
+2. Click anywhere on your canvas and drag the mouse diagonally, using the same motion as when dragging a selection box. The shape will appear immediately after you release the mouse button.
+3. To adjust fill and border colors, you can use the Inspector menu.
