@@ -77,8 +77,8 @@ The tool box contains tools that are very useful in the process of planning and 
 # Task 4: How to add and modify shapes in your canvas
 1. Select The Shape Tool you want to insert from the toolbox on the left (Rectangle Tool, Ellipse/Arc Tool, Star/Polygon Tool, 3D Box Tool, Spiral Tool).
 2. Click anywhere on your canvas and drag the mouse diagonally, using the same motion as when dragging a selection box. The shape will appear immediately after you release the mouse button.
-3. To adjust fill and border colors, you can use the Palette menu.
 
+![Shape](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/dd4c3422-d1eb-40e4-84ee-736322807b13)
 
-
+3. To adjust fill colors, you can use the Palette menu.
 4. To move the shape, press the mouse button and hold, while dragging it to the desired position (hold Ctrl to move the shape in horizontal or vertical direction only); release the mouse button.
