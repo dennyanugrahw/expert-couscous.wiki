@@ -11,6 +11,9 @@ Online meetings use audio and video conferencing (optional) between two or more 
 Before starting, make sure the Microsoft Teams is set up on your computer and have microsoft account.
 # Tasks:
 ## How to create meeting in calendar
-1. Open Microsoft Teams
+1. Open Microsoft Teams.
+2. In the Toolbar on the left, click Calendar.
 
+
+![tombol calendar](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/5b39f5c0-86e5-4c13-bf81-b2f401364f92)
 
