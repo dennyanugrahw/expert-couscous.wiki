@@ -23,6 +23,9 @@ Before starting, make sure the Microsoft Teams is set up on your computer and ha
 
 4. You can switch the calendar view by clicking on Day, Work week, or Week. Different calendar view will appear depending on which setting you choose.
 
-
+![Work week](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/abadea11-a9fa-4949-b6f0-afd5d178a299)
 
 5. You can choose spesific date and time by clicking column in the middle. A new pop up will appear.
+
+
+
