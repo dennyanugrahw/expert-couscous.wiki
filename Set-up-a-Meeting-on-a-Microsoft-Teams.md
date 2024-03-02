@@ -41,14 +41,10 @@ Before starting, make sure the Microsoft Teams is set up on your computer and ha
 
 # How to start meeting using Calendar in Microsoft Teams
 1. In the Calendar menu, click meeting you have added.
-
-
-
 2. A new pop up will appear, click **Join** button to start meeting. You can also click **Edit** button the meeting if you want to change new meeting details.
 
+![join meeting](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/bb125a32-a2b2-43bb-acda-d0232034cc0a)
 
-
-3. When the room is ready, your screen meeting will appear. You can adjust your meeting in device settings.
-
+3. When the room is ready, your screen meeting will appear.
 
 
