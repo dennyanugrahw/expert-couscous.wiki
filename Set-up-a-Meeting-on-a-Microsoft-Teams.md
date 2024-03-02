@@ -47,7 +47,7 @@ Before starting, make sure the Microsoft Teams is set up on your computer and ha
 
 3. When the room is ready, your screen meeting will appear.
 
-
+![join meeting setting](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/7bd22da3-ee74-43b4-9ef1-4791c145b90c)
 
 1. You can turn on the camera and mic. When your camera in on, you will notice background filter will turn on and you can choose whether  blur your background or replace it entirely with any image you want.
 2. You can adjust your meeting by clicking device setting.
