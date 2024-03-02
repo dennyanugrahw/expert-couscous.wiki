@@ -19,7 +19,7 @@ Before starting, make sure the Microsoft Teams is set up on your computer and ha
 
 3. A calendar menu will show up. You can click **New meeting** button on above to setting the schedule for a new meeting.
 
-
+![New meeting](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/0ef7c129-4c7b-40b0-a6bf-1a80a3f6e6b2)
 
 4. You can switch the calendar view by clicking on Day, Work week, or Week. Different calendar view will appear depending on which setting you choose.
 
