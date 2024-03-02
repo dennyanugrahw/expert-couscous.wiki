@@ -27,7 +27,7 @@ Before starting, make sure the Microsoft Teams is set up on your computer and ha
 
 5. You can choose spesific date and time by clicking column in the middle. A new pop up will appear.
 
-![new meeting details](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/1148de67-1e10-4147-8751-430058de85f2)
+
 
 1. Select time zone which same with your country.
 2. Write a title for your meeting room.
