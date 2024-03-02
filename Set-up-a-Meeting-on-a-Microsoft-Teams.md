@@ -27,7 +27,7 @@ Before starting, make sure the Microsoft Teams is set up on your computer and ha
 
 5. You can choose spesific date and time by clicking column in the middle. A new pop up will appear.
 
-
+![new meeting details](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/ec17644e-9ae2-4d6a-b456-696e09d2dacb)
 
 1. Select time zone which same with your country.
 2. Write a title for your meeting room.
@@ -37,3 +37,18 @@ Before starting, make sure the Microsoft Teams is set up on your computer and ha
 6. Write down to add locaation you want to appear in meeting room.
 7. Add content to the body of the invite to inform participants on the purpose of the meeting.
 8. Click save after editing the schedule.
+9. You can bypass the lobby and add who can present the meeting by clicking drop down menu on the right.
+
+# How to start meeting using Calendar in Microsoft Teams
+1. In the Calendar menu, click meeting you have added.
+
+
+
+2. A new pop up will appear, click **Join** button to start meeting. You can also click **Edit** button the meeting if you want to change new meeting details.
+
+
+
+3. When the room is ready, your screen meeting will appear. You can adjust your meeting in device settings.
+
+
+
