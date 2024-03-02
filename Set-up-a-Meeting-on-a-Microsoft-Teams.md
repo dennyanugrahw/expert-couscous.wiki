@@ -17,7 +17,7 @@ Before starting, make sure the Microsoft Teams is set up on your computer and ha
 
 ![tombol calendar](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/5b39f5c0-86e5-4c13-bf81-b2f401364f92)
 
-3. A calendar menu will show up. You can click **New meeting** button on above to setting the schedule for a new meeting.
+3. A calendar menu will show up. You can click **New meeting** button located on above to setting the schedule for a new meeting.
 
 ![New meeting](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/0ef7c129-4c7b-40b0-a6bf-1a80a3f6e6b2)
 
@@ -27,5 +27,13 @@ Before starting, make sure the Microsoft Teams is set up on your computer and ha
 
 5. You can choose spesific date and time by clicking column in the middle. A new pop up will appear.
 
+![new meeting details](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/1148de67-1e10-4147-8751-430058de85f2)
 
-
+1. Select time zone which same with your country.
+2. Write a title for your meeting room.
+3. Enter the email addresses in the Required Attendees box you want you want to invite to the meeting.
+4. Select a start and end time for the meeting.
+5. If you need the meeting to be recurring, select the Does Not Repeat drop down box and a recurring selection(s) drop down box will appear.
+6. Write down to add locaation you want to appear in meeting room.
+7. Add content to the body of the invite to inform participants on the purpose of the meeting.
+8. Click save after editing the schedule.
