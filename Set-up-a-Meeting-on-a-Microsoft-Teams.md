@@ -46,6 +46,9 @@ Before starting, make sure the Microsoft Teams is set up on your computer and ha
 ![join meeting](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/bb125a32-a2b2-43bb-acda-d0232034cc0a)
 
 3. When the room is ready, your screen meeting will appear.
+
+
+
 1. You can turn on the camera and mic. When your camera in on, you will notice background filter will turn on and you can choose whether  blur your background or replace it entirely with any image you want.
 2. You can adjust your meeting by clicking device setting.
 3. You can click Noise supression drop-down menu to adjust voice the meeting.
@@ -56,5 +59,4 @@ You have now completed creating a meeting with calendar on Microsoft Teams.
 # Reference:
 ## Components of meeting room
 
-
-
+![room](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/5674841e-f9e8-4a82-8324-97be01422260)
