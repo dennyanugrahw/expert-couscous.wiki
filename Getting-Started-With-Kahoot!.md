@@ -53,4 +53,6 @@ To be able to create a Kahoot, you need to be logged into your Kahoot! account.
 
 3. Choose what you want to start with. In this case, click Blank canvas.
 
+![Blank canvas](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/aa48dda6-5f36-4b81-9315-de62776e19f5)
+
 
