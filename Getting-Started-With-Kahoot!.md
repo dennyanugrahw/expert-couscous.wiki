@@ -8,8 +8,8 @@ Kahoot! is a game-based learning platform that makes it easy to create, share an
 
 ## How to play a game of Kahoot!
 As a Kahoot! user, you can add people as players. This allows you to:
-* See same game you are playing
-* See more players join the game
+* See same game you are playing with other palyers.
+* See more players join the game.
 
 ### Prerequisites
 To be able to play and add players, you need to be logged into your Kahoot! account.
@@ -17,5 +17,8 @@ To be able to play and add players, you need to be logged into your Kahoot! acco
 1. Open the [kahoot.com](kahoot.com)
 2. Click on a kahoot on your **Home** page or click **Discover** page
 
+![Discover](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/3bfa0104-f94f-4099-8cfa-957bff54f544)
+
+3. You can search for games or you can just click on the **Discover** page
 
 
