@@ -31,5 +31,8 @@ To be able to play and add players, you need to be logged into your Kahoot! acco
 * The other players can join the game by entering **Game Pin** above the screen.
 * You can adjust game setting by clicking **Setting** button below the screen.
 
+![Game lobby](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/e95aebfb-03e7-4854-90bb-9c8772ea4894)
+
+6. Other players enter the pin in the mobile app or or at [kahoot.it](kahoot.it).
 
 
