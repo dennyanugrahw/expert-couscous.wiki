@@ -27,7 +27,7 @@ To be able to play and add players, you need to be logged into your Kahoot! acco
 
 ![Start game](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/903a5559-e444-48d1-af6e-0bd574b141f6)
 
-5. Now you are entering Game lobby
+5. Now you are entering Game lobby.
 * The other players can join the game by entering **Game Pin** above the screen.
 * You can adjust game setting by clicking **Setting** button below the screen.
 
@@ -37,7 +37,7 @@ To be able to play and add players, you need to be logged into your Kahoot! acco
 
 ![Kahoot mobile](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/12d0cee4-f082-4150-87d4-8df856e1166f)
 
-7. Once all players has joined, click **Start**
+7. Once all players has joined, click **Start**.
 
 ![Play the game](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/7d8bcd56-7220-472e-9d51-300d12a0b6b0)
 
@@ -46,7 +46,10 @@ To be able to play and add players, you need to be logged into your Kahoot! acco
 To be able to create a Kahoot, you need to be logged into your Kahoot! account.
 ### Steps
 1. Open the [kahoot.com](kahoot.com).
-2. Click **Create** button on the top of the screen or click **Create a new kahoot** on **Home** page
+2. Click **Create** button on the top of the screen or click **Create a new kahoot** on **Home** page.
 
+![Create button](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/d760b971-b330-4368-9d54-f1bd2e22ea25)
+
+3. Choose what you want to start with. In this case, click Blank canvas.
 
 
