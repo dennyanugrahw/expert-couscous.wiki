@@ -71,9 +71,14 @@ To be able to create a Kahoot, you need to be logged into your Kahoot! account.
 
 5. Add title and desription so other playes can find and play your Kahoot.
 
-
+![finishing](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/4a982b37-4296-4226-a38e-fd7950d8d3c3)
 
 6. You can **Preview** to see your Kahoot, or **Start** to play the game, or **Share** with other players to use your Kahoot question. And click Done.
+
+![done](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/193ec735-93bd-4fff-85de-a914c669a7ab)
+
+## Summary
+Kahoot! is a tool that delivers and presents questions to students. It is set up as a game that students can play either individually or in groups. Instructors provide students with multiple-choice questions, which are projected on a classroom screen. Here is an information graphic showing the Kahoot!’s rapid growth to 50M users, 2013-2017.
 
 
 
