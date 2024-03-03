@@ -37,4 +37,16 @@ To be able to play and add players, you need to be logged into your Kahoot! acco
 
 ![Kahoot mobile](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/12d0cee4-f082-4150-87d4-8df856e1166f)
 
-7. 
+7. Once all players has joined, click **Start**
+
+![Play the game](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/7d8bcd56-7220-472e-9d51-300d12a0b6b0)
+
+## How to create a Kahoot!
+### Prerequisites
+To be able to create a Kahoot, you need to be logged into your Kahoot! account.
+### Steps
+1. Open the [kahoot.com](kahoot.com).
+2. Click **Create** button on the top of the screen or click **Create a new kahoot** on **Home** page
+
+
+
