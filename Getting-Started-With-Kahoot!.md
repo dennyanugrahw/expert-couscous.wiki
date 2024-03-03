@@ -35,4 +35,6 @@ To be able to play and add players, you need to be logged into your Kahoot! acco
 
 6. Other players enter the pin in the mobile app or or at [kahoot.it](kahoot.it).
 
+![Kahoot mobile](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/12d0cee4-f082-4150-87d4-8df856e1166f)
 
+7. 
