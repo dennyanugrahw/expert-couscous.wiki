@@ -21,4 +21,6 @@ To be able to play and add players, you need to be logged into your Kahoot! acco
 
 3. You can search for games or you can just click on the **Discover** page
 
+![Search](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/1db28dc7-6f4f-416d-8a7c-c0908870b9db)
 
+4. Click **Start** to begin the game
