@@ -80,5 +80,11 @@ To be able to create a Kahoot, you need to be logged into your Kahoot! account.
 ## Summary
 Kahoot! is a tool that delivers and presents questions to students. It is set up as a game that students can play either individually or in groups. Instructors provide students with multiple-choice questions, which are projected on a classroom screen. Here is an information graphic showing the Kahoot!’s rapid growth to 50M users, 2013-2017.
 
+![Kahoot_MAU_growth_2013_2017](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/f675d741-e4bf-42aa-9007-d9fd8c54b490)
+
+### Source: [kahoot.com](kahoot.com)
+
+### Need help with somethiing?
+Contact 
 
 
