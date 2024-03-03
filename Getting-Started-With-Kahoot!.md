@@ -2,6 +2,7 @@
 In this topic you will learn how to get started with Kahoot. Here are the features this guide is going to cover:
 1. [What is Kahoot! and what is it used for?](#what-is-kahoot-and-what-is-it-used-for)
 2. [How to play a game of Kahoot!](#how-to-play-a-game-of-kahoot)
+3. [How to create a Kahoot!](#how-to-create-a-kahoot)
 
 ## What is Kahoot! and what is it used for?
 Kahoot! is a game-based learning platform that makes it easy to create, share and play learning games or trivia quizzes in minutes. Kahoot! is a game-based learning platform used to review students' knowledge, for formative assessment or as a break from traditional classroom activities.
