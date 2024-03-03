@@ -84,7 +84,5 @@ Kahoot! is a tool that delivers and presents questions to students. It is set up
 
 ### Source: [kahoot.com](kahoot.com)
 
-### Need help with somethiing?
-Contact 
-
-
+### Need help with something?
+Contact [anugrahwicaksono99@gmail.com](mailto:anugrahwicaksono99@gmail.com).
