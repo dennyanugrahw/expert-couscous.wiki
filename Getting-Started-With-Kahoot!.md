@@ -55,4 +55,25 @@ To be able to create a Kahoot, you need to be logged into your Kahoot! account.
 
 ![Blank canvas](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/aa48dda6-5f36-4b81-9315-de62776e19f5)
 
+4. Kahoot! question menu will appear
+
+![Edit question 1](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/9d192433-d997-42ef-973d-b5738b5f3857)
+
+![Edit question 2](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/fb5686fa-6d44-4e00-bceb-332dcb885435)
+
+1. Type the title of the question
+2. Add image or video by clicking an image button. You can upload image on your own or choose one of Kahoot! library.
+3. Type the answer and alternative answers and choose the right answer by mark it on the right answer.
+4. You can adjust the question in the setting menu on the right.
+5. You can add question on Kahoot! question bank to create questions faster or you can create your own question.
+6. You can multiply the questions by clicking **Add more answers** menu below.
+7. Click **Save** button when everything is fixed.
+
+5. Add title and desription so other playes can find and play your Kahoot.
+
+
+
+6. You can **Preview** to see your Kahoot, or **Start** to play the game, or **Share** with other players to use your Kahoot question. And click Done.
+
+
 
