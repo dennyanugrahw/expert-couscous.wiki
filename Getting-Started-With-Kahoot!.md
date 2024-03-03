@@ -14,13 +14,22 @@ As a Kahoot! user, you can add people as players. This allows you to:
 ### Prerequisites
 To be able to play and add players, you need to be logged into your Kahoot! account.
 ### Steps
-1. Open the [kahoot.com](kahoot.com)
-2. Click on a kahoot on your **Home** page or click **Discover** page
+1. Open the [kahoot.com](kahoot.com).
+2. Click on a kahoot on your **Home** page or click **Discover** page.
 
 ![Discover](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/3bfa0104-f94f-4099-8cfa-957bff54f544)
 
-3. You can search for games or you can just click on the **Discover** page
+3. You can search for games or you can just click on the **Discover** page.
 
 ![Search](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/1db28dc7-6f4f-416d-8a7c-c0908870b9db)
 
-4. Click **Start** to begin the game
+4. Click **Start** to begin the game.
+
+![Start game](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/903a5559-e444-48d1-af6e-0bd574b141f6)
+
+5. Now you are entering Game lobby
+* The other players can join the game by entering **Game Pin** above the screen.
+* You can adjust game setting by clicking **Setting** button below the screen.
+
+
+
