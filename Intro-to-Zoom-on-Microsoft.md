@@ -9,7 +9,7 @@ To start video conference, you always start with registering your account in Sig
 
 
 
-### Figure 1 Join a Meeting
-### Figure 2 Sign Up
-### Figure 3 Sign In
+##### Figure 1 Join a Meeting
+##### Figure 2 Sign Up
+##### Figure 3 Sign In
 
