@@ -7,7 +7,9 @@ Zoom is a video conferencing platform that can be used through a computer deskto
 # Start using Zoom
 To start video conference, you always start with registering your account in Sign Up button, if you have an account already, click Sign In button. You can just start video conference right away by clicking Join a Meeting.
 
-Fiture 1 Join a Meeting
-Fiture 2 Sign Up
-Fiture 3 Sign In
+
+
+### Figure 1 Join a Meeting
+### Figure 2 Sign Up
+### Figure 3 Sign In
 
