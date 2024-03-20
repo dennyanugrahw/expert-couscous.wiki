@@ -7,9 +7,15 @@ Zoom is a video conferencing platform that can be used through a computer deskto
 # Start using Zoom
 To start video conference, you always start with registering your account in Sign Up button, if you have an account already, click Sign In button. You can just start video conference right away by clicking Join a Meeting.
 
-
+![Join meeting](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/ff8a9fab-fc25-4f08-a09b-9d15d391a96f)
 
 ##### Figure 1 Join a Meeting
+
+![Sign Up](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/a29b3808-d034-494a-bcf8-e65719e4cae8)
+
 ##### Figure 2 Sign Up
+
+![Sign In](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/28d48390-9478-4535-8673-cbce77a3dba4)
+
 ##### Figure 3 Sign In
 
