@@ -19,5 +19,9 @@ To start video conference, you always start with registering your account in **S
 
 ![Sign In](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/28d48390-9478-4535-8673-cbce77a3dba4)
 
-# Zoom Interface
+# Join Zoom meeting
+To start your online conference, There are to ways to join a meeting. First, use your own room and second use another person room by get the Meeting ID or Personal Link Name. You can also organize your video conference in Setting menu before starting meeting.
 
+When you select New meeting button, your room conference will appear. You can choose to start the conference with or without video by clicking arrow under the button.
+
+You can quickly start the conference by select Join button to enter another room conference and input the meeting ID. Fill your room name to identify yourself. If you want to set the meeting in spesific time and date, select Schedule button and manage your meeting.
