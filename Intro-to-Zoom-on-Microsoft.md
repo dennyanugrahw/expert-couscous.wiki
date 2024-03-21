@@ -32,6 +32,6 @@ You can quickly start the conference by select **Join** button to enter another 
 
 ![Personal room](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/3ad22059-500c-46f5-b9f9-df67d3dda5a5)
 
-##### Figure 4 Join meeting with participant
+##### Figure 5 Join meeting with participant
 
 ![Join room](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/ea406357-3748-4bf0-af6c-b8a5bc036e0f)
