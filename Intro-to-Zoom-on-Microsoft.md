@@ -20,10 +20,10 @@ To start video conference, you always start with registering your account in **S
 ![Sign In](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/28d48390-9478-4535-8673-cbce77a3dba4)
 
 # Join Zoom meeting
-To start your online conference, There are to ways to join a meeting. First, use your own room and second use another person room by get the Meeting ID or Personal Link Name. You can also organize your video conference in Setting menu before starting meeting. Modify your meeting presentation by selecting new features on the top of bar
+To start your online conference, There are to ways to join a meeting. First, use your own room and second use another person room by get the **Meeting ID** or **Personal Link Name**. You can also organize your video conference in **Setting** menu before starting meeting. Modify your meeting presentation by selecting new features on the top of bar
 
 ![Halaman utama Zoom](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/1d9c74fb-bbb5-49e8-b25f-bf3712307fdd)
 
-When you select New meeting button, your room conference will appear. You can choose to start the conference with or without video by clicking arrow under the button. Your Meeting ID will be also appear below the button.
+When you select **New meeting** button, your room conference will appear. You can choose to start the conference with or without video by clicking arrow under the button. Your **Meeting ID** will be also appear below the button.
 
-You can quickly start the conference by select Join button to enter another room conference and input the meeting ID and password. Fill your room name to identify yourself. If you want to set the meeting in spesific time and date, select Schedule button and manage your meeting.
+You can quickly start the conference by select **Join** button to enter another room conference and input the meeting ID and password. Fill your room name to identify yourself. If you want to set the meeting in spesific time and date, select **Schedule** button and manage your meeting.
