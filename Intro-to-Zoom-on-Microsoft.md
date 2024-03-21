@@ -27,3 +27,11 @@ To start your online conference, There are to ways to join a meeting. First, use
 When you select **New meeting** button, your room conference will appear. You can choose to start the conference with or without video by clicking arrow under the button. Your **Meeting ID** will be also appear below the button.
 
 You can quickly start the conference by select **Join** button to enter another room conference and input the meeting ID and password. Fill your room name to identify yourself. If you want to set the meeting in spesific time and date, select **Schedule** button and manage your meeting.
+
+##### Figure 4 Personal room
+
+![Personal room](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/3ad22059-500c-46f5-b9f9-df67d3dda5a5)
+
+##### Figure 4 Join meeting with participant
+
+![Join room](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/ea406357-3748-4bf0-af6c-b8a5bc036e0f)
