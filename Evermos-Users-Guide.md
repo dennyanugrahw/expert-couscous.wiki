@@ -9,7 +9,7 @@ Here comes my text. The next one is a set of steps:
 1. Step 1.
 2. Step 2....
 
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+[https://berikhtiar.com/denny.anugrah.wicaksono/product/azziyad-mukena-mukena-dewasa-polos-renda-katun-mikro-premium?share_id=VFZSQmQwMUVRWHBOYWtFMVQwUlpNa3hVUlROTlZFVTBUbXBSTUUxNmEzZE9SRms5](https://berikhtiar.com/denny.anugrah.wicaksono/product/azziyad-mukena-mukena-dewasa-polos-renda-katun-mikro-premium?share_id=VFZSQmQwMUVRWHBOYWtFMVQwUlpNa3hVUlROTlZFVTBUbXBSTUUxNmEzZE9SRms5)
 * 1. 1. 1. 
 1. 
 1. 
@@ -64,6 +64,7 @@ To be able to sell product, you need to be logged into your Evermos account.
 
 ### Result
 The buyer or consumer get the link from droppshipper which direct to purchase menu.
+[https://berikhtiar.com/denny.anugrah.wicaksono/product/azziyad-mukena-mukena-dewasa-polos-renda-katun-mikro-premium?share_id=VFZSQmQwMUVRWHBOYWtFMVQwUlpNa3hVUlROTlZFVTBUbXBSTUUxNmEzZE9SRms5](https://berikhtiar.com/denny.anugrah.wicaksono/product/azziyad-mukena-mukena-dewasa-polos-renda-katun-mikro-premium?share_id=VFZSQmQwMUVRWHBOYWtFMVQwUlpNa3hVUlROTlZFVTBUbXBSTUUxNmEzZE9SRms5).
 ### Example
 _In this section example on performing the steps to achieve the expected result._
 
