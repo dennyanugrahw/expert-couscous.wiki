@@ -38,19 +38,32 @@ Evermos is a reseller platform based on sharia principles with a variety of cura
 Evermos is a reseller platform with a variety of curated local halal products, has reseller community coverage throughout Indonesia, as well as an integrated reseller training program.
 ### Detailed Overview
 You can become a dropshipper at Evermos by registering through the application, establishing your own shop, and reselling products from the catalog with promotions on social media.
+
+![Green Monochromatic Ordering Process Infographic](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/4e1e7a83-5dfd-47e3-a27b-f45d9cc92bed)
+
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
 
 
 ## Task
-### Summary
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
+How to start dropship in Evermos
 ### Prerequisites
-_In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
+To be able to sell product, you need to be logged into your Evermos account.
 ### Steps
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+1. Open Evermos app in your mobile phone.
+2. Search the products in the search column at the top of the homepage. To find spesific product by category, scroll down and click **Category** menu. You can sort and filter products by price, promotions, category, and more by scrolling down to the **Recommendations** menu or by directly selecting the desired product at the bottom of the menu.
+
+
+
+3. To sell the product, select **Promote** and choose how to share the product. Click '**Products with Consumer Price**' if you wish to share products along with the Consumer Price in the message details, or click '**Products without Consumer Price**' if you prefer to set your own Consumer Price.
+
+
+
+4. Select the customers to share the selected product link. To share the product link on various social media platforms, click '**Share on social media**' in the menu at the bottom.
+
+
 ### Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
+The buyer or consumer get the link from droppshipper which direct to purchase menu.
 ### Example
 _In this section example on performing the steps to achieve the expected result._
 
