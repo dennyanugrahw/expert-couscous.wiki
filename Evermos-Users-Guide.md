@@ -28,7 +28,8 @@ Tables in the wiki:
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 # Overview
-Here you can find a set of example pages. You can use them as guidance on how to organize your own pages on GitHub.
+Evermos is a reseller platform based on sharia principles with a variety of curated local halal products, reach of the reseller community throughout Indonesia, as well as an integrated reseller training program. Evermos provides more than 65,000++ various daily necessities products ranging from food, drinks, worship equipment, women's and men's fashion, body care and beauty products, health as well as various digital products such as PLN tokens, credit and other varieties that are ready for sale.
+
 # Instructions
 1. Choose the project to document.
 2. Define your target audience.
