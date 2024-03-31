@@ -30,27 +30,14 @@ Tables in the wiki:
 # Overview
 Evermos is a reseller platform based on sharia principles with a variety of curated local halal products, reach of the reseller community throughout Indonesia, as well as an integrated reseller training program. Evermos provides more than 65,000++ various daily necessities products ranging from food, drinks, worship equipment, women's and men's fashion, body care and beauty products, health as well as various digital products such as PLN tokens, credit and other varieties that are ready for sale.
 
-# Instructions
-1. Choose the project to document.
-2. Define your target audience.
-3. Define the deliverable you will create for your target audience.
-4. Develop the UA asset.
-5. Publish the UA asset.
-# Templates
-To make your work easier, there are several templates that represent the different information types you can use to write your software documentation.
-When writing your pages, make sure you keep the different types of information clearly separated. This means that you use:
+![Overview Evermos](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/6b4c524e-b2c4-45b7-907d-6a3c3fc912f4)
 
-| Information type | Description |
- --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ## Concept
 ### Summary
-_In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
+Evermos is a reseller platform with a variety of curated local halal products, has reseller community coverage throughout Indonesia, as well as an integrated reseller training program.
 ### Detailed Overview
-_In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+You can become a dropshipper at Evermos by registering through the application, establishing your own shop, and reselling products from the catalog with promotions on social media.
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
 
