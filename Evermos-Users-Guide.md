@@ -3,29 +3,7 @@
 2. [My topic subtitle](#my-topic-subtitle)
 
 
-# My Topic Title
-## My topic subtitle
-Here comes my text. The next one is a set of steps:
-1. Step 1.
-2. Step 2....
 
-[https://berikhtiar.com/denny.anugrah.wicaksono/product/azziyad-mukena-mukena-dewasa-polos-renda-katun-mikro-premium?share_id=VFZSQmQwMUVRWHBOYWtFMVQwUlpNa3hVUlROTlZFVTBUbXBSTUUxNmEzZE9SRms5](https://berikhtiar.com/denny.anugrah.wicaksono/product/azziyad-mukena-mukena-dewasa-polos-renda-katun-mikro-premium?share_id=VFZSQmQwMUVRWHBOYWtFMVQwUlpNa3hVUlROTlZFVTBUbXBSTUUxNmEzZE9SRms5)
-* 1. 1. 1. 
-1. 
-1. 
-
-> text for a quote 
-
-| col1 | col2| col3 |
---- | --- | ---
-
-Tables in the wiki:
-
-| **Information type** | **Description** |
- --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 # Overview
 Evermos is a reseller platform based on sharia principles with a variety of curated local halal products, reach of the reseller community throughout Indonesia, as well as an integrated reseller training program. Evermos provides more than 65,000++ various daily necessities products ranging from food, drinks, worship equipment, women's and men's fashion, body care and beauty products, health as well as various digital products such as PLN tokens, credit and other varieties that are ready for sale.
@@ -53,20 +31,45 @@ To be able to sell product, you need to be logged into your Evermos account.
 1. Open Evermos app in your mobile phone.
 2. Search the products in the search column at the top of the homepage. To find spesific product by category, scroll down and click **Category** menu. You can sort and filter products by price, promotions, category, and more by scrolling down to the **Recommendations** menu or by directly selecting the desired product at the bottom of the menu.
 
+![Search menu](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/73287d19-2456-4cf5-bf5f-0463b9ef6565)
+
+##### Figure 1. Search menu in homepage.
+
+![Klik Search menu](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/e15ca0ca-e52a-4f2c-9e95-595015cad68b)
+
+##### Figure 2. Typing product in Search menu.
+
+![Rekomendasi](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/a6040101-7351-4ffb-a950-0b3961a962a5)
+
+##### Figure 3. Recommendation menu.
+
+3. To sell the product, select **Promote** and choose how to share the product. 
+
+![Promosikan](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/4b0c1901-8d8a-4328-a2c7-4c5601ef3b27)
+
+##### Figure 4. Promote to share the product.
+
+4. Select the pricing method for consumers.
+
+![Tentukan harga produk](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/aa55904b-6714-4702-9cb0-1daaeb8eefa9)
+
+##### Figure 5. Choose the price.
+
+| **Information type** | **Description** |
+ --- | ---
+| Products with Consumer Price | If you prefer to share products along with the Consumer Price |
+| Products without Consumer Price | If you prefer to set your own Consumer Price |
 
 
-3. To sell the product, select **Promote** and choose how to share the product. Click '**Products with Consumer Price**' if you wish to share products along with the Consumer Price in the message details, or click '**Products without Consumer Price**' if you prefer to set your own Consumer Price.
-
-
-
-4. Select the customers to share the selected product link. To share the product link on various social media platforms, click '**Share on social media**' in the menu at the bottom.
-
+5. Select the customers to share the selected product link. To share the product link on various social media platforms, click '**Share on social media**' in the menu at the bottom.
 
 ### Result
 The buyer or consumer get the link from droppshipper which direct to purchase menu.
 [https://berikhtiar.com/denny.anugrah.wicaksono/product/azziyad-mukena-mukena-dewasa-polos-renda-katun-mikro-premium?share_id=VFZSQmQwMUVRWHBOYWtFMVQwUlpNa3hVUlROTlZFVTBUbXBSTUUxNmEzZE9SRms5](https://berikhtiar.com/denny.anugrah.wicaksono/product/azziyad-mukena-mukena-dewasa-polos-renda-katun-mikro-premium?share_id=VFZSQmQwMUVRWHBOYWtFMVQwUlpNa3hVUlROTlZFVTBUbXBSTUUxNmEzZE9SRms5).
 ### Example
-_In this section example on performing the steps to achieve the expected result._
+The purchase menu appears after the buyer or consumer click the link of the product.
+
+![Hasil link](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/000a7e6c-f16a-46e1-8cf7-b8c8d7a317da)
 
 ## Reference
 ### Summary
