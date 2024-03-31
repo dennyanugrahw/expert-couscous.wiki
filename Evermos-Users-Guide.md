@@ -63,7 +63,12 @@ To be able to sell product, you need to be logged into your Evermos account.
 
 5. Select the customers to share the selected product link. To share the product link on various social media platforms, click '**Share on social media**' in the menu at the bottom.
 
+![Bagikan ke siapa](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/0e5c79df-e353-4e6d-9067-f9613b4cd2d7)
+
 ### Result
+
+![Link konsumen](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/4f236b11-a667-4c6c-9336-b45f20fdc548)
+
 The buyer or consumer get the link from droppshipper which direct to purchase menu.
 [https://berikhtiar.com/denny.anugrah.wicaksono/product/azziyad-mukena-mukena-dewasa-polos-renda-katun-mikro-premium?share_id=VFZSQmQwMUVRWHBOYWtFMVQwUlpNa3hVUlROTlZFVTBUbXBSTUUxNmEzZE9SRms5](https://berikhtiar.com/denny.anugrah.wicaksono/product/azziyad-mukena-mukena-dewasa-polos-renda-katun-mikro-premium?share_id=VFZSQmQwMUVRWHBOYWtFMVQwUlpNa3hVUlROTlZFVTBUbXBSTUUxNmEzZE9SRms5).
 ### Example
