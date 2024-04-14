@@ -1,5 +1,30 @@
 # Overview
-VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
+VLC is a free and open-source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols. VLC played on most platforms media files with numerous streaming protocols, multimedia files, DVDs, audio CDs, VCDs, and DVDs. It provides basic video recording, editing, and cutting along with advanced functionality like audio and video filters and subtitle synchronization.
+
+![VLC Media Player](https://github.com/dennyanugrahw/expert-couscous/assets/101915168/b0fe49c0-e315-495d-96d1-4e5cd9bb8fe6)
+
+# Advantages of VLC Media Player
+The following explains some of the advantages of VLC Media Player has:
+* VLC media player has the capability to play almost all types of Files, Discs, Webcams, Devices and Streams. 
+* Available download in all operating systems: (a) Windows, (b) Mac OS X, (c) Android, (d) Ios.
+* No spyware, No ads, No user tracking.
+* VLC has hardware decoding on most platforms. It supports 0-copy on the GPU and can fallback on software when required.
+
+# Minimum requirements for using VLC Media Player
+VLC Media Player requires one of the following operating systems:
+* Windows XP SP3 to the last version of Windows 11.
+* Mac OS X 10.7.5 or later.
+* Ubuntu 18.04 “Bionic Beaver", Ubuntu 16.04 “Xenial Xerus.”
+#####  For a detailed list of requirements and operating systems supported, see the VLC Media Player website:
+| Operating Systems | Website |
+ --- | ---
+| VLC for Windows | [https://www.videolan.org/vlc/download-windows.html](https://www.videolan.org/vlc/download-windows.html) |
+| VLC for Mac OS X | [https://www.videolan.org/vlc/download-macosx.html](https://www.videolan.org/vlc/download-macosx.html) |
+| VLC for Linux | [https://www.videolan.org/vlc/download-ubuntu.html](https://www.videolan.org/vlc/download-ubuntu.html) |
+| VLC for Android | [https://www.videolan.org/vlc/download-android.html](https://www.videolan.org/vlc/download-android.html) |
+| VLC for IOS | [https://www.videolan.org/vlc/download-ios.html](https://www.videolan.org/vlc/download-ios.html) |
+
+
 # Instructions
 1. Choose the project to document.
 2. Define your target audience.
